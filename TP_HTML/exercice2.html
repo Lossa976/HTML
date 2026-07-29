@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abel&family=Bubbler+One&display=swap" rel="stylesheet">
+    <style>
+        body{ 
+            background-color: #0b1320;
+       
+        }
+
+        .contentMenu {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border:  2px solid rgb(80, 119, 143) ;
+            border-radius: 20px;
+            background-color: #16233B;
+        }
+
+        .logo {
+            border: 2px solid rgb(0, 157, 255);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            background-color: deepskyblue;
+            color:black;
+            
+
+        }
+
+        .menu {
+            width: 40%;
+            height: 50px;
+            display: flex;
+            justify-content: space-around;
+
+        }
+
+        .menu a {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            margin: 17px;
+        }
+
+
+        .content2Rect {
+            margin: 30px auto;
+            display: flex;
+            justify-content: space-between;
+            border-radius: 20px;
+            background-image: url("image/images.jpeg");
+        }
+
+        .rect {
+            width: 48%;
+            color: white;
+            font-size: 20px;
+            padding: 12px;
+            height: 250px;
+            background-image: linear-gradient(rgba(7, 21, 37, 0.75), rgba(1, 7, 15, 0.75));
+            border-radius: 20px;
+        }
+
+       
+
+        .rect h1 {
+            font-size: 25px;
+            font-family: "Abel", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+
+
+        }
+
+        .rect p {
+            font-size: 20px;
+        }
+
+        .rect button {
+            padding: 10px;
+            width: 30%;
+            margin: 20px auto;
+            background-color: #00C4EE; 
+            color: black;
+            border: 1px solid ;
+            border-radius: 10px;
+        }
+
+        .rect button:hover {
+            background-color: darkblue;
+        }
+
+        .rectangle {
+            height: 250px;
+           border: 2px solid;
+            padding: 15px;
+            border-radius: 20px;
+            background-image: url("image/images\ \(2\).jpeg");
+            background-size: cover;
+            background-position: center;
+
+
+        }
+        .rectangle h1{
+             color: white;
+        }
+       .rectangle p{
+        color: white;
+       }
+        
+
+        .rectangle a {
+            font-size: 20px;
+            padding: 8px;
+            color:black;
+            border-radius: 10px;
+            text-decoration: none;
+
+        }
+
+        .a1 {
+            background-color: #00C4EE; 
+            ;
+
+        }
+
+        
+        
+
+        .content6rect {
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .rectang1{
+            border: 1px solid black;
+            height: 200px;
+            border-radius: 20px;
+            background-image: url(image/images\ \(9\).jpeg);
+             background-size: cover;
+            background-position: center;
+            color: white;
+            
+
+            
+        }
+        .rectang h4 {
+            margin-top: 100px;
+            
+        }
+        .rectang p {
+            margin-top: 20px;
+            
+        }
+
+
+        .rectang2 {
+            border: 1px solid black ;
+            height: 200px;
+            border-radius: 20px;
+            background-image: url(image/images\ \(8\).jpeg);
+             background-size: cover;
+            background-position: center;
+            color: white;
+
+            
+
+            
+        }
+        .rectang h4 {
+            margin-top: 100px;
+            
+        }
+        .rectang p {
+            margin-top: 20px;
+            
+        }
+       
+
+        .rectang3 {
+            border: 1px solid black;
+            height: 200px;
+            border-radius: 20px;
+            background-image: url(image/images\ \(7\).jpeg);
+             background-size: cover;
+            background-position: center;
+            color: white;
+
+
+            
+        }
+        .rectang h4 {
+            margin-top: 100px;
+           
+        }
+        .rectang p {
+            margin-top: 20px;
+            
+        }
+        
+        .rectang4{
+            border: 1px solid black ;
+            height: 200px;
+            border-radius: 20px;
+            background-image: url(image/images\ \(6\).jpeg);
+             background-size: cover;
+            background-position: center;
+            color: white;
+
+
+            
+        }
+        .rectang h4 {
+            margin-top: 100px;
+            
+        }
+        .rectang p {
+            margin-top: 20px;
+            
+        }
+
+
+        .rectang5{
+            border: 1px solid black;
+            height: 200px;
+            border-radius: 20px;
+            background-image: url(image/images\ \(5\).jpeg);
+             background-size: cover;
+            background-position: center;
+            color: white;
+
+
+            
+        }
+        .rectang h4 {
+            margin-top: 100px;
+            
+        }
+        .rectang p {
+            margin-top: 20px;
+            
+        }
+
+        .rectang6{
+            border: 1px solid black ;
+            height: 200px;
+            border-radius: 20px;
+            background-image: url(image/images\ \(4\).jpeg);
+             background-size: cover;
+            background-position: center;
+            color: white;
+
+
+            
+        }
+        .rectang h4 {
+            margin-top: 100px;
+            
+        }
+        .rectang p {
+            margin-top: 20px;
+            
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <div class="contentMenu">
+        <div class="logo">CS</div>
+        <div class="menu">
+            <a href="">Accueil</a>
+            <a href="">A Propos</a>
+            <a href="">Services</a>
+            <a href="">Contact</a>
+
+        </div>
+    </div>
+    <div class="content2Rect">
+        <div class="rect">
+            <h1>proteger votre monde numerique</h1>
+            <p>une cybersecurite efficace protege vos donnees vos appareils et votre entreprise contre les attaque</p>
+            <button>Decourir nos solutions</button>
+        
+        </div>
+        <div class="rect">
+            <h1> Les menaces fréquentes </h1>
+            <ul>
+                <li>Phishing et faux e-mails</li>
+                <li>Virus et logiciels malveillants</li>
+                <li>Rançongiciel</li>
+                <li>Vol de mots de passe </li>
+                <li>Fuite de données</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="rectangle">
+        <h1>Une protection compléte pour votre entreprise</h1>
+        <p>Nous vous aidons à securiser vos reseau, vos données et vos equipes. Notre objectif est de détecter les
+            risque avant qu'ils ne deviennent une veritable attaque informatique.</p>
+
+            <p>24/7
+               surveilance 
+            </p>
+            <p>99,9%
+                Disponibilité
+            
+                
+            <p>360°
+            portection</p>
+
+        <a href="" class="a1">Protéger mon entreprise </a>
+        
+
+    </div>
+
+    <div class="content6rect">
+        <div class="rectang1">
+            <h4> Audit de sécurité</h4>
+            <p>Analyse les failles et les vulnérabilités de votre système</p>
+            <a href="">En savoir plus -> </a>
+        </div>
+
+
+        <div class="rectang2">
+            <h4> Protction réseau</h4>
+            <p>sécurisez vos connexions avec par-feu, VPN et contrôle d'accès</p>
+        <a href="">En savoir plus -> </a>
+        </div>
+        
+        <div class="rectang3">
+            <h4> Anti-phishing</h4>
+            <p>Appenez à reconnaitre les faux e-mails et lien dangeureux</p>
+            <a href="">En savoir plus -> </a>
+        </div>
+
+        <div class="rectang4" >
+            <h4> Sauvegarde </h4>
+            <p>Consevez vos fichiers importants dnas un espace sècurisé</p>
+            <a href="">En savoir plus -> </a>
+        </div>
+
+
+        <div class="rectang5">
+            <h4> Gestion des accès </h4>
+            <p>contrôlez les personnes autorisées à accéder à vos données</p>
+            <a href="">En savoir plus -> </a>
+
+
+        </div>
+
+        
+        <div class="rectang6">
+            <h4>Réponse aux incidents</h4>
+            <p>Rèagisez rapidement afin de reduire les degâts d'une attaque </p>
+            <a href="">En savoir plus -> </a>
+        </div>
+    </div>
+
+</body>
+
+</html>
